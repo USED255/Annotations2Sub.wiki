@@ -1,1 +1,1 @@
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/28155e10849a40eb8d02f341073f2901)](https://www.codacy.com/gh/USED255/Annotations2Sub/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=USED255/
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/28155e10849a40eb8d02f341073f2901)](https://www.codacy.com/gh/USED255/Annotations2Sub/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=USED255/)
