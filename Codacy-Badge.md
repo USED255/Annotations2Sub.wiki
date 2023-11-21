@@ -1,1 +1,0 @@
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/28155e10849a40eb8d02f341073f2901)](https://app.codacy.com/gh/USED255/Annotations2Sub/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
